@@ -9,9 +9,9 @@ local player = Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
 
 -- ========= SETTINGS =========
-local TITLE        = "DEMON // CYBER SYSTEM"
-local SUBTITLE     = "INITIALIZING VISUAL MODULE"
-local BOTTOM_TEXT  = "INITIALIZING VISUAL MODULE"
+local TITLE        = "TRADE // FREEZE SYSTEM"
+local SUBTITLE     = "INITIALIZING SCRIPT"
+local BOTTOM_TEXT  = "INITIALIZING SCRIPT MODULE"
 local TARGET       = 98      -- stops here
 local DURATION     = 9       -- roughly how many seconds to reach the target
 
